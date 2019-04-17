@@ -50,6 +50,6 @@ dotnet run --environment Development
 
 **注意** *当使用相对路径时，路径相对的是运行命令行时的“当前工作目录”，而并非项目所在目录，或者编译后的 dll 文件所在目录。*
 
-持续保留数据时，如果遇到需要更新数据库结构的情况，应该手动对数据库文件[执行数据库迁移](https://github.com/jijiechen/dotnetclub/wiki/%E6%89%8B%E5%8A%A8%E6%89%A7%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E7%89%88%E6%9C%AC%E8%BF%81%E7%A7%BB)。
+持续保留数据时，如果遇到需要更新数据库结构的情况，应该手动对数据库文件[执行数据库迁移](https://github.com/jijiechen/dotnetclub/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%89%88%E6%9C%AC%E8%BF%81%E7%A7%BB#%E5%8F%98%E6%9B%B4%E6%95%B0%E6%8D%AE%E5%BA%93%E7%BB%93%E6%9E%84)。
 
 
