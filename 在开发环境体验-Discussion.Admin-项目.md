@@ -30,10 +30,16 @@ npm run build
 }
 ```
 
-准备工作完成之后，运行命令行启动程序：
+准备工作完成之后，在控制台窗口切换到 `src/Discussion.Admin` 项目目录，并运行命令行以启动程序：
 
 ```
 dotnet run --environment Development
+```
+
+再打开另一个控制台窗口，并切换到 `src/Discussion.Admin/ClientApp` 项目下的子目录，并运行命令行以启动前端项目：
+
+```
+npm run start
 ```
 
 然后打开浏览器访问 `http://localhost:5050` 以查看论坛管理后台。
