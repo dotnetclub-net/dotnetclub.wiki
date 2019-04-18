@@ -26,7 +26,7 @@ dotnet run --environment Development
 
 后面的 `--environment Development` 参数指示以“Development”作为环镜名称加载相关配置。
 
-网站启动成功之后，可以打开浏览器并访问 `http://localhost:5000` 访问网站首页。
+网站启动成功之后，可以打开浏览器并访问 `http://localhost:5020` 访问网站首页。(默认的端口配置位于 `src/Discussion.Web/Properties/launchSettings.json` 文件中)
 
 ### 自动创建数据库
 
