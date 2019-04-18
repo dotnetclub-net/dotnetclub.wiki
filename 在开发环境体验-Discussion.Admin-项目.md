@@ -20,9 +20,9 @@ npm run build
 
 在运行之前，需要为 `Discussion.Admin` 准备一个数据库，准备数据库的过程是通过运行论坛前台的 `Discussion.Web` 项目来完成的，其具体过程，请参考[前台文档](https://github.com/jijiechen/dotnetclub/wiki/%E5%9C%A8%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%AD%E4%BD%93%E9%AA%8C-Discussion.Web#%E8%87%AA%E5%8A%A8%E5%88%9B%E5%BB%BA%E6%95%B0%E6%8D%AE%E5%BA%93)。
 
-当有了能够持续维持数据的前台数据库文件之后，需要在 `Discussion.Admin` 项目中创建/修改 appsettings.json 文件，并在其中把数据库位置指向论坛前台 `Discussion.Web` 已经指定的数据库文件。
+当有了能够持续维持数据的前台数据库文件之后，需要在 `Discussion.Admin` 项目中创建/修改 `appsettings.json` 文件，并在其中把数据库位置指向论坛前台 `Discussion.Web` 已经指定的数据库文件。
 
-比如，如果 `Discussion.Web` 项目有一个在“当前工作目录”的数据库文件，那么在 Discussion.Admin 项目中，对应的配置文件为：
+比如，如果 `Discussion.Web` 项目有一个在“当前工作目录”的数据库文件，那么在 `Discussion.Admin` 项目中，对应的配置文件为：
 
 ```
 {
