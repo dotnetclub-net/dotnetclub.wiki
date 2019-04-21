@@ -9,14 +9,14 @@
   "Logging": {
     "LogLevel": {
       "Default": "Warning",
-      "Console": {
-//    ^^^^^^^^^^
-        "LogLevel": {
-          "Default": "Information"
-//        ^^^^^^^^^^^^^^^^^^^^^^^^
-        }
-      }
     },
+    "Console": {
+//  ^^^^^^^^^^
+      "LogLevel": {
+        "Default": "Information"
+//      ^^^^^^^^^^^^^^^^^^^^^^^^
+      }
+    }
     "PathFormat": "logs/log-{Date}.log",
     "FileSizeLimitBytes": 20971520
   }
