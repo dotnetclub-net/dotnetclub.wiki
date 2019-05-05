@@ -41,6 +41,7 @@ dotnet run --environment Development
 ```
 npm run start
 ```
+注意：在运行上面的 npm 命令时，可能会自动弹出 `http://localhost:4200` 的浏览器窗口，请忽略并关闭该窗口。
 
 然后打开浏览器访问 `http://localhost:5050` 以查看论坛管理后台。
 
