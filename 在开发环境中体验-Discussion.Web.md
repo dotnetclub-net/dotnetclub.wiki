@@ -44,7 +44,7 @@ dotnet run --environment Development
 
 ```
 {
-  "sqliteConnectionString": "Data Source=dotnetclub.db"
+  "pgsqlConnectionString": "Data Source=dotnetclub.db"
 }
 ```
 
